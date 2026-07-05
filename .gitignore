@@ -1,0 +1,9 @@
+﻿datasets/**/*.csv
+pretrained/**/*.pkl
+checkpoints/*.pth
+savemodel/
+results/
+log/*.txt
+__pycache__/
+*.pyc
+.vscode/
