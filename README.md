@@ -105,13 +105,7 @@ python script/test_multispilt.py
 
 If you use this code or the matched-split protocol, please cite:
 
-```bibtex
-@inproceedings{domaindta2026,
-  title     = {DomainDTA: Rethinking Cold-Split Evaluation for Multi-Domain Drug-Target Affinity Prediction},
-  author    = {Aljanabi, Qahtan Adnan and Deng, Ya and Huang, Zhijian and Zhang, Yuanpeng and Deng, Lei and Cai, Hongmin},
-  year      = {2026}
-}
-```
+
 
 *(Update with the final venue/BibTeX once published.)*
 
